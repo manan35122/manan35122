@@ -1,12 +1,11 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Abdulmanan%20Arshad&fontSize=60&fontColor=fff&desc=AI%20Engineer%20%7C%20LLMs%20%7C%20Agents%20%7C%20RAG%20%7C%20GenAI&descAlignY=55&descSize=20" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=260&section=header&text=Abdulmanan%20Arshad&fontSize=48&fontColor=fff&textAlignY=38&desc=AI%20Engineer%20%7C%20LLMs%20%7C%20Agents%20%7C%20RAG%20%7C%20GenAI&descAlignY=62&descSize=18" width="100%"/>
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdulmanan-arshad)
-[![Portfolio](https://img.shields.io/badge/Portfolio-E34F26?style=for-the-badge&logo=vercel&logoColor=white)](https://your-portfolio-link.com)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your-email@example.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdulmanan-arshad/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mananarshad351@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/manan35122)
 
 <br/>
