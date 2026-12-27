@@ -1,9 +1,19 @@
-# Abdulmanan Arshad
+<img src="https://raw.githubusercontent.com/manan35122/manan35122/main/assets/profile.svg" width="100%" alt="Abdulmanan Arshad — AI Engineer · Generative AI &amp; Agentic AI" />
 
-**AI Engineer · Generative AI & Agentic AI**  
 Islamabad, Pakistan · [LinkedIn](https://www.linkedin.com/in/abdulmanan-arshad/) · [Email](mailto:mananarshad351@gmail.com)
 
 I build AI applications that use tools, remember context and let people review decisions. I graduated in Computer Science from FAST-NUCES Islamabad and worked on document retrieval and real-time computer vision at AXI Technologies.
+
+<p>
+  <img src="https://raw.githubusercontent.com/manan35122/manan35122/main/assets/python.svg" width="76" alt="Python" />
+  <img src="https://raw.githubusercontent.com/manan35122/manan35122/main/assets/pytorch.svg" width="76" alt="PyTorch" />
+  <img src="https://raw.githubusercontent.com/manan35122/manan35122/main/assets/scikitlearn.svg" width="76" alt="scikit-learn" />
+  <img src="https://raw.githubusercontent.com/manan35122/manan35122/main/assets/opencv.svg" width="76" alt="OpenCV" />
+  <img src="https://raw.githubusercontent.com/manan35122/manan35122/main/assets/fastapi.svg" width="76" alt="FastAPI" />
+  <img src="https://raw.githubusercontent.com/manan35122/manan35122/main/assets/postgresql.svg" width="76" alt="PostgreSQL" />
+  <img src="https://raw.githubusercontent.com/manan35122/manan35122/main/assets/docker.svg" width="76" alt="Docker" />
+  <img src="https://raw.githubusercontent.com/manan35122/manan35122/main/assets/git.svg" width="76" alt="Git" />
+</p>
 
 ## Selected work
 
