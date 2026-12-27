@@ -1,73 +1,32 @@
-<div align="center">
+# Abdulmanan Arshad
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=260&section=header&text=Abdulmanan%20Arshad&fontSize=48&fontColor=fff&textAlignY=38&desc=AI%20Engineer%20%7C%20LLMs%20%7C%20Agents%20%7C%20RAG%20%7C%20GenAI&descAlignY=62&descSize=18" width="100%"/>
+**AI Engineer · Generative AI & Agentic AI**  
+Islamabad, Pakistan · [LinkedIn](https://www.linkedin.com/in/abdulmanan-arshad/) · [Email](mailto:mananarshad351@gmail.com)
 
-<br/>
+I build AI applications that use tools, remember context and let people review decisions. I graduated in Computer Science from FAST-NUCES Islamabad and worked on document retrieval and real-time computer vision at AXI Technologies.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdulmanan-arshad/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mananarshad351@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/manan35122)
+## Selected work
 
-<br/>
+### [Outrivo](https://github.com/manan35122/outrivo) · [Open the app](https://outrivo.vercel.app/)
 
-## 🛠 Tech Stack
+A sales assistant that finds leads and drafts outreach. I separated conversation history from long-term business preferences so users can start a new chat without repeating their brief. Users choose which leads to save and review drafts before sending.
 
-**Agentic Frameworks**
+[Agent tools](https://github.com/manan35122/outrivo/blob/main/agent/app/tools.py) · [Workspace logic](https://github.com/manan35122/outrivo/blob/main/agent/app/workspace.py) · Python, LangGraph, FastAPI, PostgreSQL, Next.js
 
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![LlamaIndex](https://img.shields.io/badge/LlamaIndex-6E40C9?style=for-the-badge&logoColor=white)
-![CrewAI](https://img.shields.io/badge/CrewAI-FF4B4B?style=for-the-badge&logoColor=white)
+### [GigBid](https://github.com/manan35122/gigbid)
 
-**LLM Providers**
+A multi-agent assistant for a simulated freelance marketplace. It checks project fit, retrieves relevant work samples and drafts proposals for human approval. I compared four retrieval strategies on 144 template queries. The best achieved **0.939 Recall@5**.
 
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Anthropic](https://img.shields.io/badge/Anthropic-191919?style=for-the-badge&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
-![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logoColor=white)
+[Evaluation and limitations](https://github.com/manan35122/gigbid#measured-results-from-this-projects-own-runs) · LangGraph, MCP, FastAPI, React
 
-**Vector Databases**
+### [Browser-based computer vision](https://github.com/manan35122/AI-based-Proctoring-App)
 
-![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=for-the-badge&logoColor=white)
-![Chroma](https://img.shields.io/badge/Chroma-FF7139?style=for-the-badge&logoColor=white)
-![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge&logoColor=white)
-![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logoColor=white)
+A webcam prototype that runs object detection and facial landmark tracking in the browser. It records a timeline for review. Gaze estimates alone cannot establish misconduct.
 
-**ML / DL**
+YOLO11n, ONNX Runtime Web, MediaPipe
 
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![scikit--learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![YOLO](https://img.shields.io/badge/YOLO-00FFFF?style=for-the-badge&logoColor=black)
+## Research
 
-**Languages & Backend**
+**FedArgus** was my final-year project on intrusion detection. I combined convolutional, temporal and Transformer encoders in PyTorch, then ran six ablation experiments. The model reached **91.4% accuracy on Edge-IIoTset** without retraining on that dataset.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-
-**Databases**
-
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-**Tools & Platforms**
-
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
-<br/>
-
-## 📊 GitHub Stats
-
-<img src="https://github-readme-stats.vercel.app/api?username=manan35122&show_icons=true&theme=radical&hide_border=true" width="48%"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=manan35122&theme=radical&hide_border=true" width="48%"/>
-
-</div>
+I'm open to AI and backend engineering roles in Islamabad, Rawalpindi and remote teams hiring in Pakistan.
